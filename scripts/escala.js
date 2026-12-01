@@ -1,4 +1,4 @@
-
+/*
 document.addEventListener("DOMContentLoaded", () => {
     const escalas = [
         { nome: "DEZEMBRO", arquivo: "" }
@@ -23,11 +23,11 @@ document.addEventListener("DOMContentLoaded", () => {
         container.appendChild(div);
     });
 });
+*/
 
-/*
 document.addEventListener("DOMContentLoaded", () => {
     const escalas = [
-        { nome: "NOVEMBRO", arquivo: "" }
+        { nome: "NOVEMBRO", arquivo: "./escalas/Escala-Dezembro-Liturgia.jpg" }
     ];
 
     const container = document.getElementById("escalasContainer");
@@ -48,4 +48,3 @@ document.addEventListener("DOMContentLoaded", () => {
         container.appendChild(div);
     });
 });
-*/
