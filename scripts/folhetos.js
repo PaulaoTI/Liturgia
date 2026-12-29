@@ -1,21 +1,21 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const folhetos = [
-        { data: "06-Dez-26", arquivo: "06-Dez-26.pdf", ativo: true },
-        { data: "13-Dez-26", arquivo: "13-Dez-26.pdf", ativo: true },
-        { data: "20-Dez-26", arquivo: "20-Dez-26.pdf", ativo: true },
-        { data: "24-Dez-26", arquivo: "24-Dez-26.pdf", ativo: true },
-        { data: "25-Dez-26", arquivo: "25-Dez-26.pdf", ativo: true },
-        { data: "27-Dez-26", arquivo: "27-Dez-26.pdf", ativo: true },
+        { data: "01-Jan-27", arquivo: "01-jan-27.pdf", ativo: true },
+        { data: "03-Jan-27", arquivo: "03-jan-27.pdf", ativo: true },
+        { data: "10-Jan-27", arquivo: "10-jan-27.pdf", ativo: true },
+        { data: "17-Jan-27", arquivo: "17-jan-27.pdf", ativo: true },
+        { data: "24-Jan-27", arquivo: "24-jan-27.pdf", ativo: true },
+        { data: "31-Jan-27", arquivo: "31-jan-27.pdf", ativo: true },
     ];
 
     const coresButtons = [
-        "rgb(174, 10, 224)",
-        "rgb(245, 65, 200)",
-        "rgb(174, 10, 224)",
         "#FFD700",
         "#FFD700",
         "#FFD700",
+        "#5aec20",
+        "#5aec20",
+        "#5aec20",
     ];
 
     const container = document.getElementById("folhetosContainer");
@@ -23,9 +23,9 @@ document.addEventListener("DOMContentLoaded", () => {
     folhetos.forEach((folheto, index) => {
         const div = document.createElement("div");
         div.classList.add("div-folhetos");
-        
+
         const estaAtivo = folheto.ativo;
-        
+
         const corDoButton = estaAtivo ? coresButtons[index % coresButtons.length] : "gray";
         const disabledAttr = estaAtivo ? "" : "disabled";
         const linkHref = estaAtivo ? `folhetos/${folheto.arquivo}` : "javascript:void(0)";
